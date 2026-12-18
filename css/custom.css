@@ -1,0 +1,7 @@
+.masthead {
+    background-image: linear-gradient(to bottom, transparent 20%, black 100%), url("../assets/img/everett-waterfalls.jpeg");
+}
+
+.resume-list {
+    text-align: left;
+}
